@@ -165,3 +165,4 @@
         </section>
     </div>
 <?php require "includes/footer.php"; ?>
+"// Optimized for production" 
